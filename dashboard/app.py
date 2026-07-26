@@ -1,5 +1,10 @@
+import sys
+import os
 import streamlit as st
 import time
+
+# Force Python to look in the root directory for modules
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from core.system_state import read_state
 
 st.set_page_config(
