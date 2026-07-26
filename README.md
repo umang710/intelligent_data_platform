@@ -1,5 +1,7 @@
 # Autonomous AI Control Plane 🚀
 
+🟢 **Live Demo:** [https://autonomous-ai-control-plane.up.railway.app/](https://autonomous-ai-control-plane.up.railway.app/)
+
 An intelligent, self-healing system simulator that uses predictive algorithms and AI to autonomously manage queue capacities, detect anomalies, and auto-scale infrastructure based on simulated traffic spikes. 
 
 This project bridges **Data Science** and **Site Reliability Engineering (SRE)**, demonstrating how machine learning can be used to manage cloud infrastructure and application backlogs.
