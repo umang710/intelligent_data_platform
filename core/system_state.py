@@ -2,8 +2,13 @@ import json
 import os
 import redis
 
-redis_host = os.environ.get("REDIS_HOST", "localhost")
-redis_client = redis.Redis(host=redis_host, port=6379, decode_responses=True)
+# Railway automatically injects REDIS_URL when you add a Redis database
+redis_url = os.environ.get("REDIS_URL")
+if redis_url:
+    redis_client = redis.Redis.from_url(redis_url, decode_responses=True)
+else:
+    redis_host = os.environ.get("REDIS_HOST", "localhost")
+    redis_client = redis.Redis(host=redis_host, port=6379, decode_responses=True)
 
 def write_state(data):
     try:
