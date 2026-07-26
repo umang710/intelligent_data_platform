@@ -1,0 +1,1 @@
+{"event_rate": 115, "queue_size": 30, "throughput": 85, "latency": 1.76232077196795, "risk_level": "LOW", "system_state": "NORMAL", "workload_pattern": "SPIKE", "forecast": "STABLE", "explanation": "AI decided to **resource scale up** because .", "action": "RESOURCE_SCALE_UP"}
