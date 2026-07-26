@@ -1,0 +1,14 @@
+# Database and State files
+optimization/*.db
+*.json
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+
+# OS Files
+.DS_Store
